@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>de.grumanda</groupId>
-    <artifactId>ChronoMigrator</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <artifactId>chronomigrator</artifactId>
+    <version>1.0.0</version>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
@@ -21,4 +21,11 @@
             <version>4.8.179</version>
         </dependency>
     </dependencies>
+
+    <distributionManagement>
+        <repository>
+            <id>github</id>
+            <url>https://maven.pkg.github.com/grumanda/chronoMigrator</url>
+        </repository>
+    </distributionManagement>
 </project>
